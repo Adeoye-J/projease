@@ -1,4 +1,3 @@
-import { realtime } from "inngest";
 import { prisma } from "../configs/prisma.js"
 
 
